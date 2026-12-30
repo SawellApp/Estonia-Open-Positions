@@ -2,11 +2,11 @@
 
 Browse roles in Tallinn, Tartu and elsewhere in Estonia. Locations reflect the posting. Check each role for language, work authorization and remote-work requirements.
 
-**94 listings · 2026-12-27 snapshot** · One listing per company and role. Open a role to check current availability.
+**87 listings · 2026-12-27 snapshot** · One listing per company and role. Open a role to check current availability.
 
-[All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions)
+[Search by employer or location](https://sawell.app/estonia-jobs?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions&utm_content=search) · [All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions)
 
-[Tallinn (60)](#tallinn) · [Other locations (32)](#other-locations) · [Tartu (2)](#tartu)
+[Tallinn (60)](#tallinn) · [Other locations (25)](#other-locations) · [Tartu (2)](#tartu)
 
 ## Tallinn
 
@@ -77,19 +77,14 @@ Browse roles in Tallinn, Tartu and elsewhere in Estonia. Locations reflect the p
 
 | Company | Role | Location | Job family | Posted |
 | --- | --- | --- | --- | --- |
-| Jobgether | [Estonian L2 Expertise &#124; AI Language Specialist](https://sawell.app/jobs/estonian-l2-expertise-ai-language-specialist-at-jobgether-cj_2bfe04e0b81494975e0225d0a77497345c47ff03?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia | AI and data | 2026-12-24 |
-| Jobgether | [Financial Translator (Bosnian &lt;-&gt; English)](https://sawell.app/jobs/financial-translator-bosnian-english-at-jobgether-cj_6a8221bac78f793f36be693163193a66dd1b960b?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia | Finance and compliance | 2026-12-24 |
 | Mindrift | [Record First-Person Videos of Everyday Tasks](https://sawell.app/jobs/record-first-person-videos-of-everyday-tasks-at-mindrift-cj_b89383776aa205663989b69da3293f16b87da1e3?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia (remote) | Other | 2026-12-24 |
 | Mindrift | [Record POV videos at home, flexible schedule](https://sawell.app/jobs/record-pov-videos-at-home-flexible-schedule-at-mindrift-cj_fb684b80f516f7ecc4638a07c7196153bcfaa1d8?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia (remote) | Other | 2026-12-24 |
 | Mindrift | [Record POV Videos with Your Phone](https://sawell.app/jobs/record-pov-videos-with-your-phone-at-mindrift-cj_4db8cf49aeb926b19f60f36d4574dd299d2a1313?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia (remote) | Other | 2026-12-24 |
 | Mindrift | [Remote POV video recording, choose your own hours](https://sawell.app/jobs/remote-pov-video-recording-choose-your-own-hours-at-mindrift-cj_495bd9a6c3a390ef2c19331d0b54a66251ba830b?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia (remote) | Other | 2026-12-24 |
-| Jobgether | [Data Engineer, Senior](https://sawell.app/jobs/data-engineer-senior-at-jobgether-cj_bf283cc38731c0e3700a4299ed07198587d41d80?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia | AI and data | 2026-12-23 |
 | Fortinet | [Regional Account Manager](https://sawell.app/jobs/regional-account-manager-at-fortinet-cj_5bbdb7a5da927cb9367b445ee9ebb48054d707f1?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia | Sales and marketing | 2026-12-22 |
 | Elcogen | [Process Engineer, Cell manufacturing](https://sawell.app/jobs/process-engineer-cell-manufacturing-at-elcogen-cj_aeb03f57cd976d359ece33e004a9a76222033f0c?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia | Engineering | 2026-12-22 |
 | Civitta | [Associate Partner &#124; Digital &amp; Data](https://sawell.app/jobs/associate-partner-digital-data-at-civitta-cj_8bfee4290836735ee4ab250a93ac28cb6448397a?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia | AI and data | 2026-12-22 |
-| Jobgether | [Junior Finance Manager](https://sawell.app/jobs/junior-finance-manager-at-jobgether-cj_493dffe8c3a9261c00e28fcd2d2d91b32627819b?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia | Finance and compliance | 2026-12-22 |
 | Lightspark | [Senior AML Manager, EU](https://sawell.app/jobs/senior-aml-manager-eu-at-lightspark-cj_269a2f906212f48d1f37063a1ce4312d7e1968a6?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia | Finance and compliance | 2026-12-22 |
-| Jobgether | [Software Engineer (L2) Supernetwork](https://sawell.app/jobs/software-engineer-l2-supernetwork-at-jobgether-cj_4128d001e42ccb04eead5bb29e2c54aaf2e0a228?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia | Engineering | 2026-12-21 |
 | INFUSE | [B2B Content Writer (Remote, Contract)](https://sawell.app/jobs/b2b-content-writer-remote-contract-at-infuse-cj_09a9b8a051261ae185d2bb0bbb025e2a57b8f3e0?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia | Sales and marketing | 2026-12-21 |
 | Foxway | [Data Analyst](https://sawell.app/jobs/data-analyst-at-foxway-cj_cc027fd0c7d37fcaac52d629e07f77efbac653e7?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia | AI and data | 2026-12-21 |
 | Twilio | [Software Engineer (L2) Supernetwork](https://sawell.app/jobs/software-engineer-l2-supernetwork-at-twilio-cj_088b65e1d6574c6734027d64ab3b6e8034cbb30b?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia (remote) | Engineering | 2026-12-18 |
@@ -104,11 +99,9 @@ Browse roles in Tallinn, Tartu and elsewhere in Estonia. Locations reflect the p
 | Nortal | [Chief Information Security Officer](https://sawell.app/jobs/chief-information-security-officer-at-nortal-cj_d689647c1743b0dca1caa276b76ac027d85433fc?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia | Other | 2026-12-16 |
 | EverAI | [Affiliate Manager (Remote - Estonia)](https://sawell.app/jobs/affiliate-manager-remote-estonia-at-everai-cj_3c461a132c80de98f5190affcfe07108aaf5ca71?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia | Other | 2026-12-14 |
 | Wrike | [Senior Mobile Engineer — iOS Focus](https://sawell.app/jobs/senior-mobile-engineer-ios-focus-at-wrike-cj_f0e64beef1593c280a8e13b0c9f06e6ba2687c6e?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia (remote) | Engineering | 2026-12-14 |
-| INFUSE | [Middle Project Manager (Remote, Contract)](https://sawell.app/jobs/middle-project-manager-remote-contract-at-infuse-cj_55d268380a0a88b1b1a87a9df5d165bd7cdf4d7f?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia | Other | 2026-12-11 |
 | INFUSE | [Client Success, Content Solutions (Remote, Contract)](https://sawell.app/jobs/client-success-content-solutions-remote-contract-at-infuse-cj_086411b2636432558180cbe04b6d9857ee42052f?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia | Sales and marketing | 2026-12-10 |
 | Incard | [Financial Crime Specialist](https://sawell.app/jobs/financial-crime-specialist-at-incard-cj_aec87d35c1f41b1a9db77e369491d428a7690151?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia | Finance and compliance | 2026-12-09 |
 | DoiT | [Customer Success Manager, PerfectScale](https://sawell.app/jobs/customer-success-manager-perfectscale-at-doit-cj_5e0a6f939aca249a1ffdb830bad97f7413a689fc?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia (remote) | Operations and support | 2026-12-01 |
-| Wrike | [Senior CloudOps Engineer (Network Engineer)](https://sawell.app/jobs/senior-cloudops-engineer-network-engineer-at-wrike-cj_ced553ff0f2be188cda543bad444da5df7d10020?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions) | Estonia (remote) | Engineering | 2026-11-30 |
 
 ## Tartu
 
