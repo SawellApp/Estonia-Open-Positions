@@ -6,6 +6,8 @@ Browse roles in Tallinn, Tartu and elsewhere in Estonia. Locations reflect the p
 
 [Search by employer or location](https://sawell.app/estonia-jobs?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions&utm_content=search) · [All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=ee-open-positions)
 
+> 🔌 **Want more real-time jobs?** Connect the Sawell MCP server to search live openings from Claude, ChatGPT or another AI assistant. **[Setup guide →](https://github.com/SawellApp/.github/blob/main/MCP.md)** · Sawell membership required
+
 [Tallinn (60)](#tallinn) · [Other locations (25)](#other-locations) · [Tartu (2)](#tartu)
 
 ## Tallinn
